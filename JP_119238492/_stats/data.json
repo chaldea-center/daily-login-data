@@ -116742,6 +116742,26 @@
       "eventId": 11471,
       "day": 6,
       "updatedAt": 1796177480
+    }, {
+      "isDeemedLogin": false,
+      "name": "「冠位戴冠戦：Saber」ストーム・ポッド消費0！キャンペーン再開催中！",
+      "detail": "「冠位戴冠戦：Saber」ストーム・ポッド消費0！キャンペーン再開催中！",
+      "addDetail": "",
+      "items": [],
+      "script": {
+        "titleOffset": [10000, 0],
+        "messageOffset": [-50000, 0],
+        "banners": [{
+          "bannerUrl": "/webview/loginbonus/20261202_yim9em/yim9em_s_01.png",
+          "offset": [2, 0],
+          "size": [748, 448],
+          "urlOpenType": 0
+        }],
+        "buttonOffset": [0, 0]
+      },
+      "eventId": 11477,
+      "day": 1,
+      "updatedAt": 1796206373
     }]
   }
 }
