@@ -73658,6 +73658,66 @@
     "flag": 0,
     "updatedAt": 1796500538,
     "createdAt": 1796500538
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 102955712796,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン4日目のボーナスです。（4/7日間）",
+    "fromType": 2,
+    "giftType": 1,
+    "objectId": 9670300,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 1,
+    "flag": 0,
+    "updatedAt": 1796586917,
+    "createdAt": 1796586917
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 102955712797,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン4日目のボーナスです。（4/7日間）",
+    "fromType": 2,
+    "giftType": 2,
+    "objectId": 2,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1796586917,
+    "createdAt": 1796586917
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 102955712798,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン4日目のボーナスです。（4/7日間）",
+    "fromType": 2,
+    "giftType": 2,
+    "objectId": 10115,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1796586917,
+    "createdAt": 1796586917
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 102955712813,
+    "messageRefType": 3,
+    "messageId": 4065,
+    "message": "冠位戴冠戦 Berserker＆Saber＆Archer＆Lancer ストーム・ポッド消費0！キャンペーン 開幕記念 ログインボーナスです。(11/21)",
+    "fromType": 3,
+    "giftType": 2,
+    "objectId": 100,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1796586917,
+    "createdAt": 1796586917
   }],
   "loginResult": {
     "loginMessages": [{
@@ -117147,6 +117207,29 @@
       "eventId": 11478,
       "day": 1,
       "updatedAt": 1796566253
+    }, {
+      "isDeemedLogin": false,
+      "name": "冠位戴冠戦 Berserker＆Saber＆Archer＆Lancer ストーム・ポッド消費0！キャンペーン開幕記念 ログインボーナス",
+      "detail": "開催期間中、1日1回 最大21回 ログインボーナスをプレゼント！",
+      "addDetail": "",
+      "items": [{
+        "name": "黄金の果実",
+        "num": 1
+      }],
+      "script": {
+        "buttonOffset": [0, 0],
+        "messageOffset": [-50000, 0],
+        "titleOffset": [10000, 0],
+        "banners": [{
+          "bannerUrl": "/webview/loginbonus/20260916_ueoj8b/ueoj8b_k_11.png",
+          "offset": [2, 0],
+          "size": [748, 448],
+          "urlOpenType": 0
+        }]
+      },
+      "eventId": 11471,
+      "day": 11,
+      "updatedAt": 1796586917
     }]
   }
 }
