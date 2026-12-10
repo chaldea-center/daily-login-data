@@ -73868,6 +73868,96 @@
     "flag": 0,
     "updatedAt": 1796771437,
     "createdAt": 1796771437
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103006212375,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン7日目のボーナスです。（7/7日間）",
+    "fromType": 2,
+    "giftType": 1,
+    "objectId": 9670400,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 1,
+    "flag": 0,
+    "updatedAt": 1796868659,
+    "createdAt": 1796868659
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103006212376,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン7日目のボーナスです。（7/7日間）",
+    "fromType": 2,
+    "giftType": 2,
+    "objectId": 4001,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1796868659,
+    "createdAt": 1796868659
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103006212377,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン7日目のボーナスです。（7/7日間）",
+    "fromType": 2,
+    "giftType": 2,
+    "objectId": 10115,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1796868659,
+    "createdAt": 1796868659
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103006212399,
+    "messageRefType": 3,
+    "messageId": 4111,
+    "message": "Fate/Grand Order × リアル脱出ゲーム\n「謎特異点 FINAL 無間冤罪地獄からの脱出」\n開催記念ログインボーナスです。(3/3)",
+    "fromType": 3,
+    "giftType": 1,
+    "objectId": 9312710,
+    "num": 1,
+    "limitCount": 4,
+    "lv": 80,
+    "flag": 0,
+    "updatedAt": 1796868659,
+    "createdAt": 1796868659
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103006212400,
+    "messageRefType": 3,
+    "messageId": 4068,
+    "message": "冠位戴冠戦 Berserker＆Saber＆Archer＆Lancer ストーム・ポッド消費0！キャンペーン 開幕記念 ログインボーナスです。(14/21)",
+    "fromType": 3,
+    "giftType": 2,
+    "objectId": 100,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1796868659,
+    "createdAt": 1796868659
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103006212401,
+    "messageRefType": 3,
+    "messageId": 4112,
+    "message": "「クリスマス2026」開幕直前\n特別ログインボーナスです。(1/10)",
+    "fromType": 3,
+    "giftType": 2,
+    "objectId": 100,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1796868659,
+    "createdAt": 1796868659
   }],
   "loginResult": {
     "loginMessages": [{
@@ -117474,6 +117564,77 @@
       "eventId": 11482,
       "day": 2,
       "updatedAt": 1796771437
+    }, {
+      "isDeemedLogin": false,
+      "name": "冠位戴冠戦 Berserker＆Saber＆Archer＆Lancer ストーム・ポッド消費0！キャンペーン開幕記念 ログインボーナス",
+      "detail": "開催期間中、1日1回 最大21回 ログインボーナスをプレゼント！",
+      "addDetail": "",
+      "items": [{
+        "name": "黄金の果実",
+        "num": 1
+      }],
+      "script": {
+        "messageOffset": [-50000, 0],
+        "banners": [{
+          "bannerUrl": "/webview/loginbonus/20260916_ueoj8b/ueoj8b_k_14.png",
+          "offset": [2, 0],
+          "size": [748, 448],
+          "urlOpenType": 0
+        }],
+        "buttonOffset": [0, 0],
+        "titleOffset": [10000, 0]
+      },
+      "eventId": 11471,
+      "day": 14,
+      "updatedAt": 1796868659
+    }, {
+      "isDeemedLogin": false,
+      "name": "Fate/Grand Order × リアル脱出ゲーム「謎特異点 FINAL 無間冤罪地獄からの脱出」開催記念ログインボーナス",
+      "detail": "開催期間中、1日1回 最大3回 ログインボーナスをプレゼント！",
+      "addDetail": "",
+      "items": [{
+        "name": "無間冤罪地獄からの脱出",
+        "num": 1
+      }],
+      "script": {
+        "messageOffset": [-50000, 0],
+        "banners": [{
+          "bannerUrl": "/webview/loginbonus/20261208_ks61u6/ks61u6_k_03.png",
+          "offset": [2, 0],
+          "size": [748, 448],
+          "urlOpenType": 2,
+          "urlLink": "https://news.fate-go.jp/2026/12/escape3_cp/"
+        }],
+        "buttonOffset": [0, 0],
+        "titleOffset": [10000, 0]
+      },
+      "eventId": 11482,
+      "day": 3,
+      "updatedAt": 1796868659
+    }, {
+      "isDeemedLogin": false,
+      "name": "「クリスマス2026」開幕直前 特別ログインボーナス！",
+      "detail": "開催期間中、1日1回 最大10回 ログインボーナスをプレゼント！",
+      "addDetail": "",
+      "items": [{
+        "name": "黄金の果実",
+        "num": 1
+      }],
+      "script": {
+        "messageOffset": [-50000, 0],
+        "banners": [{
+          "bannerUrl": "/webview/loginbonus/20261210_kkrz5m/kkrz5m_k_01.png",
+          "offset": [2, 0],
+          "size": [748, 448],
+          "urlOpenType": 2,
+          "urlLink": "https://news.fate-go.jp/2026/12/christmas2026_cp/"
+        }],
+        "buttonOffset": [0, 0],
+        "titleOffset": [10000, 0]
+      },
+      "eventId": 11491,
+      "day": 1,
+      "updatedAt": 1796868659
     }]
   }
 }
