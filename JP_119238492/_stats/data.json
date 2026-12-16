@@ -74588,6 +74588,111 @@
     "flag": 0,
     "updatedAt": 1797387058,
     "createdAt": 1797387058
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103148812237,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン7日目のボーナスです。（7/7日間）",
+    "fromType": 2,
+    "giftType": 1,
+    "objectId": 9670400,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 1,
+    "flag": 0,
+    "updatedAt": 1797454183,
+    "createdAt": 1797454183
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103148812238,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン7日目のボーナスです。（7/7日間）",
+    "fromType": 2,
+    "giftType": 2,
+    "objectId": 4001,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1797454183,
+    "createdAt": 1797454183
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103148812239,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン7日目のボーナスです。（7/7日間）",
+    "fromType": 2,
+    "giftType": 2,
+    "objectId": 10115,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1797454183,
+    "createdAt": 1797454183
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103148812285,
+    "messageRefType": 3,
+    "messageId": 4075,
+    "message": "冠位戴冠戦 Berserker＆Saber＆Archer＆Lancer ストーム・ポッド消費0！キャンペーン 開幕記念 ログインボーナスです。(21/21)",
+    "fromType": 3,
+    "giftType": 2,
+    "objectId": 100,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1797454183,
+    "createdAt": 1797454183
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103148812286,
+    "messageRefType": 3,
+    "messageId": 4122,
+    "message": "「清麗の夜は仄かな淡雪のようで」開幕直前\nカウントダウンログインボーナスです。",
+    "fromType": 3,
+    "giftType": 2,
+    "objectId": 100,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1797454183,
+    "createdAt": 1797454183
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103148812287,
+    "messageRefType": 3,
+    "messageId": 4122,
+    "message": "「清麗の夜は仄かな淡雪のようで」開幕直前\nカウントダウンログインボーナスです。",
+    "fromType": 3,
+    "giftType": 2,
+    "objectId": 4001,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1797454183,
+    "createdAt": 1797454183
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103148812288,
+    "messageRefType": 3,
+    "messageId": 4119,
+    "message": "「クリスマス2026」開幕直前\n特別ログインボーナスです。(8/10)",
+    "fromType": 3,
+    "giftType": 2,
+    "objectId": 2,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1797454183,
+    "createdAt": 1797454183
   }],
   "loginResult": {
     "loginMessages": [{
@@ -118768,6 +118873,79 @@
       "eventId": 11494,
       "day": 1,
       "updatedAt": 1797387058
+    }, {
+      "isDeemedLogin": false,
+      "name": "冠位戴冠戦 Berserker＆Saber＆Archer＆Lancer ストーム・ポッド消費0！キャンペーン開幕記念 ログインボーナス",
+      "detail": "開催期間中、1日1回 最大21回 ログインボーナスをプレゼント！",
+      "addDetail": "",
+      "items": [{
+        "name": "黄金の果実",
+        "num": 1
+      }],
+      "script": {
+        "banners": [{
+          "bannerUrl": "/webview/loginbonus/20260916_ueoj8b/ueoj8b_k_21.png",
+          "offset": [2, 0],
+          "size": [748, 448],
+          "urlOpenType": 0
+        }],
+        "titleOffset": [10000, 0],
+        "buttonOffset": [0, 0],
+        "messageOffset": [-50000, 0]
+      },
+      "eventId": 11471,
+      "day": 21,
+      "updatedAt": 1797454183
+    }, {
+      "isDeemedLogin": false,
+      "name": "「クリスマス2026」開幕直前 特別ログインボーナス！",
+      "detail": "開催期間中、1日1回 最大10回 ログインボーナスをプレゼント！",
+      "addDetail": "",
+      "items": [{
+        "name": "聖晶石",
+        "num": 1
+      }],
+      "script": {
+        "banners": [{
+          "bannerUrl": "/webview/loginbonus/20261210_kkrz5m/kkrz5m_k_08.png",
+          "offset": [2, 0],
+          "size": [748, 448],
+          "urlOpenType": 2,
+          "urlLink": "https://news.fate-go.jp/2026/12/christmas2026_cp/"
+        }],
+        "titleOffset": [10000, 0],
+        "buttonOffset": [0, 0],
+        "messageOffset": [-50000, 0]
+      },
+      "eventId": 11491,
+      "day": 8,
+      "updatedAt": 1797454183
+    }, {
+      "isDeemedLogin": false,
+      "name": "「清麗の夜は仄かな淡雪のようで」開幕直前 カウントダウンログインボーナス！",
+      "detail": "開催期間中、1日1回 4日間日替わりでログインボーナスをプレゼント！",
+      "addDetail": "",
+      "items": [{
+        "name": "黄金の果実",
+        "num": 1
+      }, {
+        "name": "呼符",
+        "num": 1
+      }],
+      "script": {
+        "banners": [{
+          "bannerUrl": "/webview/loginbonus/20261217_kn5sio/kn5sio_s_01.png",
+          "offset": [2, 0],
+          "size": [748, 448],
+          "urlOpenType": 0
+        }],
+        "titleOffset": [10000, 0],
+        "buttonOffset": [0, 0],
+        "messageOffset": [-50000, 0]
+      },
+      "eventId": 11498,
+      "day": 1,
+      "updatedAt": 1797454183
     }]
   }
 }
