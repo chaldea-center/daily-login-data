@@ -74708,6 +74708,111 @@
     "flag": 0,
     "updatedAt": 1797516668,
     "createdAt": 1797516668
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103182592837,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン1日目のボーナスです。（1/7日間）",
+    "fromType": 2,
+    "giftType": 1,
+    "objectId": 9570300,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 1,
+    "flag": 0,
+    "updatedAt": 1797559041,
+    "createdAt": 1797559041
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103182592838,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン1日目のボーナスです。（1/7日間）",
+    "fromType": 2,
+    "giftType": 2,
+    "objectId": 4,
+    "num": 2000,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1797559041,
+    "createdAt": 1797559041
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103182592839,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン1日目のボーナスです。（1/7日間）",
+    "fromType": 2,
+    "giftType": 2,
+    "objectId": 10115,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1797559041,
+    "createdAt": 1797559041
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103182592844,
+    "messageRefType": 3,
+    "messageId": 4120,
+    "message": "「クリスマス2026」開幕直前\n特別ログインボーナスです。(9/10)",
+    "fromType": 3,
+    "giftType": 2,
+    "objectId": 1,
+    "num": 2000000,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1797559041,
+    "createdAt": 1797559041
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103182592845,
+    "messageRefType": 3,
+    "messageId": 4078,
+    "message": "清麗の夜は仄かな淡雪のようで\n開幕記念 ログインボーナスです。(2/14)",
+    "fromType": 3,
+    "giftType": 2,
+    "objectId": 101,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1797559041,
+    "createdAt": 1797559041
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103182592857,
+    "messageRefType": 4,
+    "messageId": 681,
+    "message": "メンテナンスによりゲームをプレイできなかったことへのお詫び (12/17 13:00実施分)",
+    "fromType": 6,
+    "giftType": 2,
+    "objectId": 2,
+    "num": 5,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1797559041,
+    "createdAt": 1797559041
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103182592859,
+    "messageRefType": 4,
+    "messageId": 682,
+    "message": "2026年11月11日(水) 18:00のメンテナンス終了以降、特定クエストのバトルにおいて、味方の援護攻撃が想定とは異なるタイミングでおこなわれてしまう不具合のお詫び (12/17 18:00掲載分)",
+    "fromType": 6,
+    "giftType": 2,
+    "objectId": 2,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1797559041,
+    "createdAt": 1797559041
   }],
   "loginResult": {
     "loginMessages": [{
@@ -119004,6 +119109,53 @@
       "eventId": 11475,
       "day": 1,
       "updatedAt": 1797516668
+    }, {
+      "isDeemedLogin": false,
+      "name": "清麗の夜は仄かな淡雪のようで 開幕記念 ログインボーナス",
+      "detail": "開催期間中、1日1回 最大14回 ログインボーナスをプレゼント！",
+      "addDetail": "",
+      "items": [{
+        "name": "白銀の果実",
+        "num": 1
+      }],
+      "script": {
+        "messageOffset": [-50000, 0],
+        "banners": [{
+          "bannerUrl": "/webview/loginbonus/20261217_jja0tm/jja0tm_k_02.png",
+          "offset": [2, 0],
+          "size": [748, 448],
+          "urlOpenType": 0
+        }],
+        "buttonOffset": [0, 0],
+        "titleOffset": [10000, 0]
+      },
+      "eventId": 11473,
+      "day": 2,
+      "updatedAt": 1797559041
+    }, {
+      "isDeemedLogin": false,
+      "name": "「クリスマス2026」開幕直前 特別ログインボーナス！",
+      "detail": "開催期間中、1日1回 最大10回 ログインボーナスをプレゼント！",
+      "addDetail": "",
+      "items": [{
+        "name": "QP",
+        "num": 2000000
+      }],
+      "script": {
+        "messageOffset": [-50000, 0],
+        "banners": [{
+          "bannerUrl": "/webview/loginbonus/20261210_kkrz5m/kkrz5m_k_09.png",
+          "offset": [2, 0],
+          "size": [748, 448],
+          "urlOpenType": 2,
+          "urlLink": "https://news.fate-go.jp/2026/12/christmas2026_cp/"
+        }],
+        "buttonOffset": [0, 0],
+        "titleOffset": [10000, 0]
+      },
+      "eventId": 11491,
+      "day": 9,
+      "updatedAt": 1797559041
     }]
   }
 }
