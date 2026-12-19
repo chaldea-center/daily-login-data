@@ -74813,6 +74813,81 @@
     "flag": 0,
     "updatedAt": 1797559041,
     "createdAt": 1797559041
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103213592101,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン2日目のボーナスです。（2/7日間）",
+    "fromType": 2,
+    "giftType": 1,
+    "objectId": 9670300,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 1,
+    "flag": 0,
+    "updatedAt": 1797645281,
+    "createdAt": 1797645281
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103213592102,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン2日目のボーナスです。（2/7日間）",
+    "fromType": 2,
+    "giftType": 2,
+    "objectId": 2,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1797645281,
+    "createdAt": 1797645281
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103213592103,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン2日目のボーナスです。（2/7日間）",
+    "fromType": 2,
+    "giftType": 2,
+    "objectId": 10115,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1797645281,
+    "createdAt": 1797645281
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103213592109,
+    "messageRefType": 3,
+    "messageId": 4121,
+    "message": "「クリスマス2026」開幕直前\n特別ログインボーナスです。(10/10)",
+    "fromType": 3,
+    "giftType": 2,
+    "objectId": 2,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1797645281,
+    "createdAt": 1797645281
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103213592110,
+    "messageRefType": 3,
+    "messageId": 4079,
+    "message": "清麗の夜は仄かな淡雪のようで\n開幕記念 ログインボーナスです。(3/14)",
+    "fromType": 3,
+    "giftType": 2,
+    "objectId": 101,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1797645281,
+    "createdAt": 1797645281
   }],
   "loginResult": {
     "loginMessages": [{
@@ -119156,6 +119231,53 @@
       "eventId": 11491,
       "day": 9,
       "updatedAt": 1797559041
+    }, {
+      "isDeemedLogin": false,
+      "name": "清麗の夜は仄かな淡雪のようで 開幕記念 ログインボーナス",
+      "detail": "開催期間中、1日1回 最大14回 ログインボーナスをプレゼント！",
+      "addDetail": "",
+      "items": [{
+        "name": "白銀の果実",
+        "num": 1
+      }],
+      "script": {
+        "buttonOffset": [0, 0],
+        "banners": [{
+          "bannerUrl": "/webview/loginbonus/20261217_jja0tm/jja0tm_k_03.png",
+          "offset": [2, 0],
+          "size": [748, 448],
+          "urlOpenType": 0
+        }],
+        "messageOffset": [-50000, 0],
+        "titleOffset": [10000, 0]
+      },
+      "eventId": 11473,
+      "day": 3,
+      "updatedAt": 1797645281
+    }, {
+      "isDeemedLogin": false,
+      "name": "「クリスマス2026」開幕直前 特別ログインボーナス！",
+      "detail": "開催期間中、1日1回 最大10回 ログインボーナスをプレゼント！",
+      "addDetail": "",
+      "items": [{
+        "name": "聖晶石",
+        "num": 1
+      }],
+      "script": {
+        "buttonOffset": [0, 0],
+        "banners": [{
+          "bannerUrl": "/webview/loginbonus/20261210_kkrz5m/kkrz5m_k_10.png",
+          "offset": [2, 0],
+          "size": [748, 448],
+          "urlOpenType": 2,
+          "urlLink": "https://news.fate-go.jp/2026/12/christmas2026_cp/"
+        }],
+        "messageOffset": [-50000, 0],
+        "titleOffset": [10000, 0]
+      },
+      "eventId": 11491,
+      "day": 10,
+      "updatedAt": 1797645281
     }]
   }
 }
