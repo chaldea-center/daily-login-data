@@ -75008,6 +75008,66 @@
     "flag": 0,
     "updatedAt": 1797817874,
     "createdAt": 1797817874
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103281567341,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン5日目のボーナスです。（5/7日間）",
+    "fromType": 2,
+    "giftType": 1,
+    "objectId": 9770500,
+    "num": 2,
+    "limitCount": 0,
+    "lv": 1,
+    "flag": 0,
+    "updatedAt": 1797886249,
+    "createdAt": 1797886249
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103281567342,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン5日目のボーナスです。（5/7日間）",
+    "fromType": 2,
+    "giftType": 2,
+    "objectId": 2000,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1797886249,
+    "createdAt": 1797886249
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103281567343,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン5日目のボーナスです。（5/7日間）",
+    "fromType": 2,
+    "giftType": 2,
+    "objectId": 10115,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1797886249,
+    "createdAt": 1797886249
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103281567355,
+    "messageRefType": 3,
+    "messageId": 4082,
+    "message": "清麗の夜は仄かな淡雪のようで\n開幕記念 ログインボーナスです。(6/14)",
+    "fromType": 3,
+    "giftType": 2,
+    "objectId": 101,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1797886249,
+    "createdAt": 1797886249
   }],
   "loginResult": {
     "loginMessages": [{
@@ -119444,6 +119504,29 @@
       "eventId": 11473,
       "day": 5,
       "updatedAt": 1797817874
+    }, {
+      "isDeemedLogin": false,
+      "name": "清麗の夜は仄かな淡雪のようで 開幕記念 ログインボーナス",
+      "detail": "開催期間中、1日1回 最大14回 ログインボーナスをプレゼント！",
+      "addDetail": "",
+      "items": [{
+        "name": "白銀の果実",
+        "num": 1
+      }],
+      "script": {
+        "buttonOffset": [0, 0],
+        "banners": [{
+          "bannerUrl": "/webview/loginbonus/20261217_jja0tm/jja0tm_k_06.png",
+          "offset": [2, 0],
+          "size": [748, 448],
+          "urlOpenType": 0
+        }],
+        "messageOffset": [-50000, 0],
+        "titleOffset": [10000, 0]
+      },
+      "eventId": 11473,
+      "day": 6,
+      "updatedAt": 1797886249
     }]
   }
 }
