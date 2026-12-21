@@ -74948,6 +74948,66 @@
     "flag": 0,
     "updatedAt": 1797730927,
     "createdAt": 1797730927
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103263376391,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン4日目のボーナスです。（4/7日間）",
+    "fromType": 2,
+    "giftType": 1,
+    "objectId": 9670300,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 1,
+    "flag": 0,
+    "updatedAt": 1797817874,
+    "createdAt": 1797817874
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103263376392,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン4日目のボーナスです。（4/7日間）",
+    "fromType": 2,
+    "giftType": 2,
+    "objectId": 2,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1797817874,
+    "createdAt": 1797817874
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103263376393,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン4日目のボーナスです。（4/7日間）",
+    "fromType": 2,
+    "giftType": 2,
+    "objectId": 10115,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1797817874,
+    "createdAt": 1797817874
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103263376403,
+    "messageRefType": 3,
+    "messageId": 4081,
+    "message": "清麗の夜は仄かな淡雪のようで\n開幕記念 ログインボーナスです。(5/14)",
+    "fromType": 3,
+    "giftType": 2,
+    "objectId": 101,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1797817874,
+    "createdAt": 1797817874
   }],
   "loginResult": {
     "loginMessages": [{
@@ -119361,6 +119421,29 @@
       "eventId": 11473,
       "day": 4,
       "updatedAt": 1797730927
+    }, {
+      "isDeemedLogin": false,
+      "name": "清麗の夜は仄かな淡雪のようで 開幕記念 ログインボーナス",
+      "detail": "開催期間中、1日1回 最大14回 ログインボーナスをプレゼント！",
+      "addDetail": "",
+      "items": [{
+        "name": "白銀の果実",
+        "num": 1
+      }],
+      "script": {
+        "buttonOffset": [0, 0],
+        "messageOffset": [-50000, 0],
+        "titleOffset": [10000, 0],
+        "banners": [{
+          "bannerUrl": "/webview/loginbonus/20261217_jja0tm/jja0tm_k_05.png",
+          "offset": [2, 0],
+          "size": [748, 448],
+          "urlOpenType": 0
+        }]
+      },
+      "eventId": 11473,
+      "day": 5,
+      "updatedAt": 1797817874
     }]
   }
 }
