@@ -119693,6 +119693,26 @@
       "eventId": 11473,
       "day": 8,
       "updatedAt": 1798078299
+    }, {
+      "isDeemedLogin": false,
+      "name": "清麗の夜は仄かな淡雪のようで 開催中！",
+      "detail": "清麗の夜は仄かな淡雪のようで 開催中！",
+      "addDetail": "",
+      "items": [],
+      "script": {
+        "titleOffset": [10000, 0],
+        "buttonOffset": [0, 0],
+        "banners": [{
+          "bannerUrl": "/webview/loginbonus/20261224_w77l25/w77l25_s_01.png",
+          "offset": [2, 0],
+          "size": [748, 448],
+          "urlOpenType": 0
+        }],
+        "messageOffset": [-50000, 0]
+      },
+      "eventId": 11476,
+      "day": 1,
+      "updatedAt": 1798121484
     }]
   }
 }
