@@ -75188,6 +75188,81 @@
     "flag": 0,
     "updatedAt": 1798078299,
     "createdAt": 1798078299
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103365250457,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン1日目のボーナスです。（1/7日間）",
+    "fromType": 2,
+    "giftType": 1,
+    "objectId": 9570300,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 1,
+    "flag": 0,
+    "updatedAt": 1798164690,
+    "createdAt": 1798164690
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103365250458,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン1日目のボーナスです。（1/7日間）",
+    "fromType": 2,
+    "giftType": 2,
+    "objectId": 4,
+    "num": 2000,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1798164690,
+    "createdAt": 1798164690
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103365250459,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン1日目のボーナスです。（1/7日間）",
+    "fromType": 2,
+    "giftType": 2,
+    "objectId": 10115,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1798164690,
+    "createdAt": 1798164690
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103365250476,
+    "messageRefType": 3,
+    "messageId": 4097,
+    "message": "天草四郎〔サンタ〕からのクリスマスプレゼントです。",
+    "fromType": 3,
+    "giftType": 2,
+    "objectId": 2,
+    "num": 10,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1798164690,
+    "createdAt": 1798164690
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103365250477,
+    "messageRefType": 3,
+    "messageId": 4085,
+    "message": "清麗の夜は仄かな淡雪のようで\n開幕記念 ログインボーナスです。(9/14)",
+    "fromType": 3,
+    "giftType": 2,
+    "objectId": 101,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1798164690,
+    "createdAt": 1798164690
   }],
   "loginResult": {
     "loginMessages": [{
@@ -119713,6 +119788,52 @@
       "eventId": 11476,
       "day": 1,
       "updatedAt": 1798121484
+    }, {
+      "isDeemedLogin": false,
+      "name": "清麗の夜は仄かな淡雪のようで 開幕記念 ログインボーナス",
+      "detail": "開催期間中、1日1回 最大14回 ログインボーナスをプレゼント！",
+      "addDetail": "",
+      "items": [{
+        "name": "白銀の果実",
+        "num": 1
+      }],
+      "script": {
+        "banners": [{
+          "bannerUrl": "/webview/loginbonus/20261217_jja0tm/jja0tm_k_09.png",
+          "offset": [2, 0],
+          "size": [748, 448],
+          "urlOpenType": 0
+        }],
+        "titleOffset": [10000, 0],
+        "messageOffset": [-50000, 0],
+        "buttonOffset": [0, 0]
+      },
+      "eventId": 11473,
+      "day": 9,
+      "updatedAt": 1798164690
+    }, {
+      "isDeemedLogin": false,
+      "name": "天草四郎〔サンタ〕からのクリスマスプレゼント",
+      "detail": "開催期間中、初回ログインで「聖晶石×10」をプレゼント！",
+      "addDetail": "",
+      "items": [{
+        "name": "聖晶石",
+        "num": 10
+      }],
+      "script": {
+        "banners": [{
+          "bannerUrl": "/webview/loginbonus/20261225_rsnc4g/rsnc4g_s_01.png",
+          "offset": [2, 0],
+          "size": [748, 448],
+          "urlOpenType": 0
+        }],
+        "titleOffset": [10000, 0],
+        "messageOffset": [-50000, 0],
+        "buttonOffset": [0, 0]
+      },
+      "eventId": 11474,
+      "day": 1,
+      "updatedAt": 1798164690
     }]
   }
 }
