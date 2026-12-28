@@ -75443,6 +75443,81 @@
     "flag": 0,
     "updatedAt": 1798423886,
     "createdAt": 1798423886
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103473628019,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン5日目のボーナスです。（5/7日間）",
+    "fromType": 2,
+    "giftType": 1,
+    "objectId": 9770500,
+    "num": 2,
+    "limitCount": 0,
+    "lv": 1,
+    "flag": 0,
+    "updatedAt": 1798495252,
+    "createdAt": 1798495252
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103473628020,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン5日目のボーナスです。（5/7日間）",
+    "fromType": 2,
+    "giftType": 2,
+    "objectId": 2000,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1798495252,
+    "createdAt": 1798495252
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103473628021,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン5日目のボーナスです。（5/7日間）",
+    "fromType": 2,
+    "giftType": 2,
+    "objectId": 10115,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1798495252,
+    "createdAt": 1798495252
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103473628038,
+    "messageRefType": 3,
+    "messageId": 4101,
+    "message": "TYPE-MOON Project\n大晦日TVスペシャル2026 放送カウントダウン\nログインボーナスです。",
+    "fromType": 3,
+    "giftType": 2,
+    "objectId": 100,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1798495252,
+    "createdAt": 1798495252
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103473628039,
+    "messageRefType": 3,
+    "messageId": 4089,
+    "message": "清麗の夜は仄かな淡雪のようで\n開幕記念 ログインボーナスです。(13/14)",
+    "fromType": 3,
+    "giftType": 2,
+    "objectId": 101,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1798495252,
+    "createdAt": 1798495252
   }],
   "loginResult": {
     "loginMessages": [{
@@ -120083,6 +120158,53 @@
       "eventId": 11473,
       "day": 12,
       "updatedAt": 1798423886
+    }, {
+      "isDeemedLogin": false,
+      "name": "清麗の夜は仄かな淡雪のようで 開幕記念 ログインボーナス",
+      "detail": "開催期間中、1日1回 最大14回 ログインボーナスをプレゼント！",
+      "addDetail": "",
+      "items": [{
+        "name": "白銀の果実",
+        "num": 1
+      }],
+      "script": {
+        "banners": [{
+          "bannerUrl": "/webview/loginbonus/20261217_jja0tm/jja0tm_k_13.png",
+          "offset": [2, 0],
+          "size": [748, 448],
+          "urlOpenType": 0
+        }],
+        "buttonOffset": [0, 0],
+        "titleOffset": [10000, 0],
+        "messageOffset": [-50000, 0]
+      },
+      "eventId": 11473,
+      "day": 13,
+      "updatedAt": 1798495252
+    }, {
+      "isDeemedLogin": false,
+      "name": "TYPE-MOON Project 大晦日TVスペシャル2026 放送カウントダウンログインボーナス",
+      "detail": "開催期間中、1日1回 3日間日替りでログインボーナスをプレゼント！",
+      "addDetail": "",
+      "items": [{
+        "name": "黄金の果実",
+        "num": 1
+      }],
+      "script": {
+        "banners": [{
+          "bannerUrl": "/webview/loginbonus/20261229_uuewnf/uuewnf_s_01.png",
+          "offset": [2, 0],
+          "size": [748, 448],
+          "urlOpenType": 2,
+          "urlLink": "https://news.fate-go.jp/2026/12/tvspecial2026/"
+        }],
+        "buttonOffset": [0, 0],
+        "titleOffset": [10000, 0],
+        "messageOffset": [-50000, 0]
+      },
+      "eventId": 11487,
+      "day": 1,
+      "updatedAt": 1798495252
     }]
   }
 }
