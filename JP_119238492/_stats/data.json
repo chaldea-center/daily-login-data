@@ -75593,6 +75593,81 @@
     "flag": 0,
     "updatedAt": 1798573174,
     "createdAt": 1798573174
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103537941409,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン7日目のボーナスです。（7/7日間）",
+    "fromType": 2,
+    "giftType": 1,
+    "objectId": 9670400,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 1,
+    "flag": 0,
+    "updatedAt": 1798657548,
+    "createdAt": 1798657548
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103537941410,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン7日目のボーナスです。（7/7日間）",
+    "fromType": 2,
+    "giftType": 2,
+    "objectId": 4001,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1798657548,
+    "createdAt": 1798657548
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103537941411,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン7日目のボーナスです。（7/7日間）",
+    "fromType": 2,
+    "giftType": 2,
+    "objectId": 10115,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1798657548,
+    "createdAt": 1798657548
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103537941562,
+    "messageRefType": 3,
+    "messageId": 4101,
+    "message": "TYPE-MOON Project\n大晦日TVスペシャル2026 放送カウントダウン\nログインボーナスです。",
+    "fromType": 3,
+    "giftType": 2,
+    "objectId": 100,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1798657548,
+    "createdAt": 1798657548
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103537941563,
+    "messageRefType": 3,
+    "messageId": 4101,
+    "message": "TYPE-MOON Project\n大晦日TVスペシャル2026 放送カウントダウン\nログインボーナスです。",
+    "fromType": 3,
+    "giftType": 2,
+    "objectId": 4001,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1798657548,
+    "createdAt": 1798657548
   }],
   "loginResult": {
     "loginMessages": [{
@@ -120327,6 +120402,33 @@
       "eventId": 11488,
       "day": 1,
       "updatedAt": 1798573174
+    }, {
+      "isDeemedLogin": false,
+      "name": "TYPE-MOON Project 大晦日TVスペシャル2026 放送カウントダウンログインボーナス",
+      "detail": "開催期間中、1日1回 3日間日替りでログインボーナスをプレゼント！",
+      "addDetail": "",
+      "items": [{
+        "name": "黄金の果実",
+        "num": 1
+      }, {
+        "name": "呼符",
+        "num": 1
+      }],
+      "script": {
+        "buttonOffset": [0, 0],
+        "messageOffset": [-50000, 0],
+        "banners": [{
+          "bannerUrl": "/webview/loginbonus/20261231_5bb945/5bb945_s_01.png",
+          "offset": [2, 0],
+          "size": [748, 448],
+          "urlOpenType": 2,
+          "urlLink": "https://news.fate-go.jp/2026/12/tvspecial2026/"
+        }],
+        "titleOffset": [10000, 0]
+      },
+      "eventId": 11489,
+      "day": 1,
+      "updatedAt": 1798657548
     }]
   }
 }
