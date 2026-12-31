@@ -75668,6 +75668,126 @@
     "flag": 0,
     "updatedAt": 1798657548,
     "createdAt": 1798657548
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103607338293,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン1日目のボーナスです。（1/7日間）",
+    "fromType": 2,
+    "giftType": 1,
+    "objectId": 9570300,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 1,
+    "flag": 0,
+    "updatedAt": 1798745589,
+    "createdAt": 1798745589
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103607338294,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン1日目のボーナスです。（1/7日間）",
+    "fromType": 2,
+    "giftType": 2,
+    "objectId": 4,
+    "num": 2000,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1798745589,
+    "createdAt": 1798745589
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103607338295,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン1日目のボーナスです。（1/7日間）",
+    "fromType": 2,
+    "giftType": 2,
+    "objectId": 10116,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1798745589,
+    "createdAt": 1798745589
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103607338296,
+    "messageRefType": 3,
+    "messageId": 4152,
+    "message": "2027年お正月キャンペーン\n1日目のおみくじボーナスです。",
+    "fromType": 2,
+    "giftType": 2,
+    "objectId": 1,
+    "num": 10000000,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1798745589,
+    "createdAt": 1798745589
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103607338297,
+    "messageRefType": 3,
+    "messageId": 4152,
+    "message": "2027年お正月キャンペーン\n1日目のおみくじボーナスです。",
+    "fromType": 2,
+    "giftType": 2,
+    "objectId": 6544,
+    "num": 5,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1798745589,
+    "createdAt": 1798745589
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103607338326,
+    "messageRefType": 3,
+    "messageId": 4154,
+    "message": "「2027年お正月キャンペーン」\n三が日限定ログインボーナスです。",
+    "fromType": 3,
+    "giftType": 1,
+    "objectId": 9770500,
+    "num": 30,
+    "limitCount": 0,
+    "lv": 1,
+    "flag": 0,
+    "updatedAt": 1798745589,
+    "createdAt": 1798745589
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103607338327,
+    "messageRefType": 3,
+    "messageId": 4153,
+    "message": "「2027年お正月キャンペーン」\nお年玉ログインボーナスです。",
+    "fromType": 3,
+    "giftType": 2,
+    "objectId": 2,
+    "num": 30,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1798745589,
+    "createdAt": 1798745589
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103607338328,
+    "messageRefType": 3,
+    "messageId": 4136,
+    "message": "「郷愁永巡刻盤 パスト・カルデア」クリア応援キャンペーン限定\n使用期限付コンティニューアイテムプレゼントです。",
+    "fromType": 3,
+    "giftType": 2,
+    "objectId": 94168001,
+    "num": 10,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 16,
+    "updatedAt": 1798745589,
+    "createdAt": 1798745589
   }],
   "loginResult": {
     "loginMessages": [{
@@ -76199,6 +76319,24 @@
         "script": {}
       }],
       "updatedAt": 1767404939
+    }, {
+      "eventId": 11515,
+      "rewards": [{
+        "day": 1,
+        "idx": 3
+      }],
+      "logs": [{
+        "day": 1,
+        "idx": 3
+      }],
+      "details": [{
+        "idx": 3,
+        "iconId": 80583,
+        "name": "ホシ吉",
+        "giftId": 700549,
+        "script": {}
+      }],
+      "updatedAt": 1798745589
     }],
     "campaignDirectBonus": [{
       "giftId": 209,
@@ -120429,6 +120567,115 @@
       "eventId": 11489,
       "day": 1,
       "updatedAt": 1798657548
+    }, {
+      "isDeemedLogin": false,
+      "name": "「郷愁永巡刻盤 パスト・カルデア」クリア応援キャンペーン　開催中！",
+      "detail": "「郷愁永巡刻盤 パスト・カルデア」クリア応援キャンペーン　開催中！",
+      "addDetail": "",
+      "items": [],
+      "script": {
+        "titleOffset": [10000, 0],
+        "buttonOffset": [0, 0],
+        "banners": [{
+          "bannerUrl": "/webview/loginbonus/20270101_u335vi/u335vi_s_01.png",
+          "offset": [2, 0],
+          "size": [748, 448],
+          "urlOpenType": 0
+        }],
+        "messageOffset": [-50000, 0]
+      },
+      "eventId": 11503,
+      "day": 1,
+      "updatedAt": 1798745589
+    }, {
+      "isDeemedLogin": false,
+      "name": "「郷愁永巡刻盤 パスト・カルデア」クリア応援キャンペーン限定\n使用期限付コンティニューアイテムプレゼント！",
+      "detail": "開催期間中、初回ログインでコンティニューアイテム「霊脈石×10」をプレゼント！",
+      "addDetail": "",
+      "items": [{
+        "name": "霊脈石",
+        "num": 10
+      }],
+      "script": {
+        "titleOffset": [10000, 0],
+        "buttonOffset": [0, 0],
+        "banners": [{
+          "bannerUrl": "/webview/loginbonus/20270101_2vuy7c/2vuy7c_s_01.png",
+          "offset": [2, 0],
+          "size": [748, 448],
+          "urlOpenType": 0
+        }],
+        "messageOffset": [-50000, 0]
+      },
+      "eventId": 11505,
+      "day": 1,
+      "updatedAt": 1798745589
+    }, {
+      "isDeemedLogin": false,
+      "name": "「元旦閑話」開幕！",
+      "detail": "「元旦閑話」開幕！",
+      "addDetail": "",
+      "items": [],
+      "script": {
+        "titleOffset": [10000, 0],
+        "buttonOffset": [0, 0],
+        "banners": [{
+          "bannerUrl": "/webview/loginbonus/20270101_r4kx7d/r4kx7d_s_01.png",
+          "offset": [2, 0],
+          "size": [748, 448],
+          "urlOpenType": 0
+        }],
+        "messageOffset": [-50000, 0]
+      },
+      "eventId": 11507,
+      "day": 1,
+      "updatedAt": 1798745589
+    }, {
+      "isDeemedLogin": false,
+      "name": "「2027年お正月キャンペーン」お年玉ログインボーナス",
+      "detail": "開催期間中、初回ログインで「聖晶石×30」をプレゼント！",
+      "addDetail": "",
+      "items": [{
+        "name": "聖晶石",
+        "num": 30
+      }],
+      "script": {
+        "titleOffset": [10000, 0],
+        "buttonOffset": [0, 0],
+        "banners": [{
+          "bannerUrl": "/webview/loginbonus/20270101_imxw5h/imxw5h_s_01.png",
+          "offset": [2, 0],
+          "size": [748, 448],
+          "urlOpenType": 0
+        }],
+        "messageOffset": [-50000, 0]
+      },
+      "eventId": 11509,
+      "day": 1,
+      "updatedAt": 1798745589
+    }, {
+      "isDeemedLogin": false,
+      "name": "「2027年お正月キャンペーン」三が日限定ログインボーナス",
+      "detail": "開催期間中、三が日限定ログインボーナスをプレゼント！",
+      "addDetail": "",
+      "items": [{
+        "name": "叡智の業火",
+        "num": 30
+      }],
+      "script": {
+        "titleOffset": [10000, 0],
+        "buttonOffset": [0, 0],
+        "banners": [{
+          "bannerUrl": "/webview/loginbonus/20270101_s8dckl/s8dckl_s_01.png",
+          "offset": [2, 0],
+          "size": [748, 448],
+          "urlOpenType": 0
+        }],
+        "messageOffset": [-50000, 0]
+      },
+      "eventId": 11510,
+      "day": 1,
+      "updatedAt": 1798745589
     }]
   }
 }
