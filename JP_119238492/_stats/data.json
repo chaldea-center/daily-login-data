@@ -75788,6 +75788,111 @@
     "flag": 16,
     "updatedAt": 1798745589,
     "createdAt": 1798745589
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103664083447,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン2日目のボーナスです。（2/7日間）",
+    "fromType": 2,
+    "giftType": 1,
+    "objectId": 9670300,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 1,
+    "flag": 0,
+    "updatedAt": 1798831762,
+    "createdAt": 1798831762
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103664083448,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン2日目のボーナスです。（2/7日間）",
+    "fromType": 2,
+    "giftType": 2,
+    "objectId": 2,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1798831762,
+    "createdAt": 1798831762
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103664083449,
+    "messageRefType": 3,
+    "messageId": 21,
+    "message": "連続ログイン2日目のボーナスです。（2/7日間）",
+    "fromType": 2,
+    "giftType": 2,
+    "objectId": 10116,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1798831762,
+    "createdAt": 1798831762
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103664083450,
+    "messageRefType": 3,
+    "messageId": 4152,
+    "message": "2027年お正月キャンペーン\n2日目のおみくじボーナスです。",
+    "fromType": 2,
+    "giftType": 2,
+    "objectId": 1,
+    "num": 10000000,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1798831762,
+    "createdAt": 1798831762
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103664083451,
+    "messageRefType": 3,
+    "messageId": 4152,
+    "message": "2027年お正月キャンペーン\n2日目のおみくじボーナスです。",
+    "fromType": 2,
+    "giftType": 2,
+    "objectId": 6565,
+    "num": 5,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1798831762,
+    "createdAt": 1798831762
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103664083725,
+    "messageRefType": 3,
+    "messageId": 4154,
+    "message": "「2027年お正月キャンペーン」\n三が日限定ログインボーナスです。",
+    "fromType": 3,
+    "giftType": 2,
+    "objectId": 1,
+    "num": 10000000,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1798831762,
+    "createdAt": 1798831762
+  }, {
+    "receiveUserId": 119238492,
+    "presentId": 103664083726,
+    "messageRefType": 3,
+    "messageId": 4154,
+    "message": "「2027年お正月キャンペーン」\n三が日限定ログインボーナスです。",
+    "fromType": 3,
+    "giftType": 2,
+    "objectId": 6999,
+    "num": 1,
+    "limitCount": 0,
+    "lv": 0,
+    "flag": 0,
+    "updatedAt": 1798831762,
+    "createdAt": 1798831762
   }],
   "loginResult": {
     "loginMessages": [{
@@ -76337,6 +76442,33 @@
         "script": {}
       }],
       "updatedAt": 1798745589
+    }, {
+      "eventId": 11515,
+      "rewards": [{
+        "day": 2,
+        "idx": 5
+      }],
+      "logs": [{
+        "day": 1,
+        "idx": 3
+      }, {
+        "day": 2,
+        "idx": 5
+      }],
+      "details": [{
+        "idx": 3,
+        "iconId": 80583,
+        "name": "ホシ吉",
+        "giftId": 700549,
+        "script": {}
+      }, {
+        "idx": 5,
+        "iconId": 80944,
+        "name": "コハ吉",
+        "giftId": 701014,
+        "script": {}
+      }],
+      "updatedAt": 1798831762
     }],
     "campaignDirectBonus": [{
       "giftId": 209,
@@ -120676,6 +120808,32 @@
       "eventId": 11510,
       "day": 1,
       "updatedAt": 1798745589
+    }, {
+      "isDeemedLogin": false,
+      "name": "「2027年お正月キャンペーン」三が日限定ログインボーナス",
+      "detail": "開催期間中、三が日限定ログインボーナスをプレゼント！",
+      "addDetail": "",
+      "items": [{
+        "name": "QP",
+        "num": 10000000
+      }, {
+        "name": "伝承結晶",
+        "num": 1
+      }],
+      "script": {
+        "titleOffset": [10000, 0],
+        "messageOffset": [-50000, 0],
+        "buttonOffset": [0, 0],
+        "banners": [{
+          "bannerUrl": "/webview/loginbonus/20270102_y76tpm/y76tpm_s_01.png",
+          "offset": [2, 0],
+          "size": [748, 448],
+          "urlOpenType": 0
+        }]
+      },
+      "eventId": 11511,
+      "day": 1,
+      "updatedAt": 1798831762
     }]
   }
 }
